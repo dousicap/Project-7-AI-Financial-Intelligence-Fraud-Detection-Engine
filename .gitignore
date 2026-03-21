@@ -1,1 +1,41 @@
+<<<<<<< HEAD
+# Dependencies
+node_modules/
+backend/venv/
+.pnp
+.pnp.*
+
+# Build / cache
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+.eggs/
+
+# Env and secrets
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+=======
 git-branching-guide.md
+>>>>>>> 4ecd489eaf599472f34a30b56d623fbfeb2f4a66

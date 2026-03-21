@@ -3,6 +3,7 @@
 > Each feature maps to a dedicated branch off `development`. Branch naming follows the convention: `feature/<feature-id>-<slug>`.
 > Assignees column is intentionally blank — fill in contributor GitHub handles before distribution.
 
+
 ---
 
 ## Branch Strategy
