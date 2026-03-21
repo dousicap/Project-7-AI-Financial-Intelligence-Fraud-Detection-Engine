@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m pytest -v --tb=short)",
+      "Read(//c//**)",
+      "Read(//c/finshield-app/**)",
+      "Bash(curl -s http://localhost:3001)"
+    ]
+  }
+}
