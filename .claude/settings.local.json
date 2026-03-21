@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(npm install:*)",
+      "Bash(python -m pytest tests/test_risk_scoring.py -v)",
+      "Bash(npm config:*)",
+      "Bash(cmd /c \"mklink /J \"\"D:\\\\Dou\\\\Project-7-AI-Financial-Intelligence-Fraud-Detection-Engine\\\\frontend\\\\node_modules\"\" \"\"C:\\\\finshield-node_modules\"\"\")",
+      "Bash(cmd /c \"dir \"\"D:\\\\Dou\\\\Project-7-AI-Financial-Intelligence-Fraud-Detection-Engine\\\\frontend\"\"\")",
+      "Bash(powershell -Command \"Get-ChildItem ''C:\\\\finshield-node_modules'' | Measure-Object | Select-Object -ExpandProperty Count\")",
+      "Bash(npm cache:*)",
+      "Bash(powershell -Command \"\\(Get-PSDrive C\\).Free / 1GB\")",
+      "Bash(cp -r \"d:/Dou/Project-7-AI-Financial-Intelligence-Fraud-Detection-Engine/frontend/src\" \"C:/finshield-test/\")",
+      "Bash(cp \"d:/Dou/Project-7-AI-Financial-Intelligence-Fraud-Detection-Engine/frontend/vitest.config.ts\" \"C:/finshield-test/\")",
+      "Bash(cp \"d:/Dou/Project-7-AI-Financial-Intelligence-Fraud-Detection-Engine/frontend/tsconfig.json\" \"C:/finshield-test/\")",
+      "Read(//c/finshield-test/src/app//**)",
+      "Read(//c/finshield-test/src/app/\\(dashboard\\)//**)",
+      "Read(//c/finshield-test/**)",
+      "Bash(npm test:*)",
+      "Bash(node \"C:/finshield-test/node_modules/.bin/vitest\" run --config \"C:/finshield-test/vitest.config.ts\" --root \"C:/finshield-test\")",
+      "Bash(node \"C:/finshield-test/node_modules/vitest/vitest.mjs\" run --root \"C:/finshield-test\")",
+      "Bash(node --max-old-space-size=512 \"C:/finshield-test/node_modules/vitest/vitest.mjs\" run --root \"C:/finshield-test\")",
+      "Bash(node --max-old-space-size=768 \"C:/finshield-test/node_modules/vitest/vitest.mjs\" run --root \"C:/finshield-test\" \"src/app/\\(dashboard\\)/ml-models\")",
+      "Bash(node --max-old-space-size=768 \"C:/finshield-test/node_modules/vitest/vitest.mjs\" run --root \"C:/finshield-test\" \"src/app/\\(dashboard\\)/risk-scoring\")"
+    ]
+  }
+}
