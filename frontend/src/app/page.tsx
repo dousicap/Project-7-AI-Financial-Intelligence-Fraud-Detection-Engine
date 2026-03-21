@@ -610,27 +610,26 @@ function TechStack() {
               <span className="w-3 h-3 rounded-full bg-green-500/70" />
               <span className="ml-2 text-slate-500 text-[11px]">fraud_pipeline.py</span>
             </div>
-            <pre className="text-slate-300 leading-6 whitespace-pre-wrap">{`<span class="text-blue-400">from</span> app.ml.onnx_pipeline <span class="text-blue-400">import</span> get_session
-<span class="text-blue-400">from</span> app.ml.risk_scorer <span class="text-blue-400">import</span> RiskScorer
-
-<span class="text-slate-500"># Sub-10ms ONNX inference</span>
-session = get_session(<span class="text-green-400">"models/fraud_classifier.onnx"</span>)
-proba, latency_ms = session.predict_proba(features)
-
-<span class="text-slate-500"># Composite risk score (F5)</span>
-scorer = RiskScorer()
-result = scorer.compute(
-    ml_score=proba[0],
-    rule_score=rule_engine.evaluate(tx),
-    velocity_score=velocity.compute(entity_id),
-    behavioral_score=profiler.deviation(entity_id),
-    network_score=graph.centrality(entity_id),
-)
-
-<span class="text-slate-500"># Decision engine</span>
-<span class="text-blue-400">if</span> result.overall_score >= <span class="text-orange-400">0.8</span>:
-    <span class="text-slate-500"># BLOCK + emit WebSocket alert</span>
-    emit_alert(tx, severity=<span class="text-green-400">"critical"</span>)`}</pre>
+            <pre className="text-slate-300 leading-6 whitespace-pre-wrap text-xs">
+<span className="text-blue-400">from</span>{" app.ml.onnx_pipeline "}<span className="text-blue-400">import</span>{" get_session\n"}
+<span className="text-blue-400">from</span>{" app.ml.risk_scorer "}<span className="text-blue-400">import</span>{" RiskScorer\n\n"}
+<span className="text-slate-500"># Sub-10ms ONNX inference</span>{"\n"}
+{"session = get_session("}<span className="text-green-400">&quot;models/fraud_classifier.onnx&quot;</span>{")\n"}
+{"proba, latency_ms = session.predict_proba(features)\n\n"}
+<span className="text-slate-500"># Composite risk score (F5)</span>{"\n"}
+{"scorer = RiskScorer()\n"}
+{"result = scorer.compute(\n"}
+{"    ml_score=proba[0],\n"}
+{"    rule_score=rule_engine.evaluate(tx),\n"}
+{"    velocity_score=velocity.compute(entity_id),\n"}
+{"    behavioral_score=profiler.deviation(entity_id),\n"}
+{"    network_score=graph.centrality(entity_id),\n"}
+{")\n\n"}
+<span className="text-slate-500"># Decision engine</span>{"\n"}
+<span className="text-blue-400">if</span>{" result.overall_score >= "}<span className="text-orange-400">0.8</span>{":\n"}
+{"    "}<span className="text-slate-500"># BLOCK + emit WebSocket alert</span>{"\n"}
+{"    emit_alert(tx, severity="}<span className="text-green-400">&quot;critical&quot;</span>{")\n"}
+            </pre>
           </div>
         </div>
         <div className="text-center mt-12">
